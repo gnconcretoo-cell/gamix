@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gamix Concreto e Bomba</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Gamix Concreto e Bomba</h1>
+    <nav>
+      <a href="#sobre">Quem Somos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#obras">Obras</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <h2>Concreto forte. Entrega rápida. Confiança que sustenta sua obra.</h2>
+    <a href="https://wa.me/5511911439407" class="botao">Fale pelo WhatsApp</a>
+  </section>
+
+  <section id="sobre">
+    <h2>Quem Somos</h2>
+    <p>A Gamix Concreto e Bomba atua com excelência na entrega de concreto usinado e bombeado para obras em toda a região oeste de São Paulo.</p>
+  </section>
+
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <ul>
+      <li>Concreto Usinado</li>
+      <li>Concreto Bombeado</li>
+      <li>Entrega para obras residenciais e comerciais</li>
+    </ul>
+  </section>
+
+  <section id="obras">
+    <h2>Obras Realizadas</h2>
+    <p>Atendemos: Itapevi, Carapicuíba, Osasco, Barueri, Santana de Parnaíba, Cotia.</p>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>📞 Telefone/WhatsApp: <a href="https://wa.me/5511911439407">11 91143-9407</a></p>
+    <p>📍 Endereço: Av. Leda Pantalena, 1712A – Itapevi/SP</p>
+    <p>🕒 Atendimento: Segunda a sábado, das 7h às 18h</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Gamix Concreto e Bomba</p>
+  </footer>
+</body>
+</html>
+
